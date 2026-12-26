@@ -2,4 +2,8 @@
  border-left 5px solid #8faf94;
  background-color:#b5ead7;
  color:#333
+ border-radius: 8px;
+ padding: 16px;
+ margin: 12px 0;
+ font-family:"宋体"
 }
