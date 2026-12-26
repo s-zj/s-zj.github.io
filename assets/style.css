@@ -1,8 +1,8 @@
 .card{
- border-left: 5px solid #8faf94;
- background-color:#b5ead7;
- color:#white;
- border-radius: 8px;
+ border-left: 5px solid #b5ead7;
+ background-color:#8faf90;
+ color:white;
+ border-radius: 10px;
  padding: 16px;
  margin: 12px 0;
  font-family:"宋体"
